@@ -1,6 +1,8 @@
+**中文** | [English](README.en.md)
+
 # rooted-modules
 
-Buliugu 的 Android root 模块合集 —— **索引门面 / catalog**。
+步六孤程 的 Android root 模块合集 —— **索引门面 / catalog**。
 
 > 本仓库不存放代码，只做目录：每个模块有自己独立的仓库、issue 与 release，点链接过去即可。
 > 收录范围：HyperOS / MIUI 生态下的 Magisk / KernelSU / Xposed(Vector) 模块。
